@@ -1,0 +1,20 @@
+# STM32CubeIDE for VS Code
+/hello_world_i2c_oled_c562re_cmake/.settings/
+/hello_world_i2c_oled_c562re_cmake/.vscode/
+/hello_world_i2c_oled_c562re_cmake/arch/
+/hello_world_i2c_oled_c562re_cmake/build/
+/hello_world_i2c_oled_c562re_cmake/cmake/
+/hello_world_i2c_oled_c562re_cmake/generated/
+/hello_world_i2c_oled_c562re_cmake/stm32c5xx_dfp/
+/hello_world_i2c_oled_c562re_cmake/stm32c5xx_drivers/
+/hello_world_i2c_oled_c562re_cmake/user_modifiable/
+/hello_world_i2c_oled_c562re_cmake/utilities/
+.clangd
+CMakePresets.JSON
+
+# User files
+/Assets/Tools/
+/Assets/Videos/
+/Assets/Docs/
+/Assets/Libs/
+/Assets/Images/HighRes/
